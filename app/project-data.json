@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Welcome",
+      "owner": "Mona Patel",
+      "status": "On track",
+      "recentActivity": "Updated the onboarding checklist and merged two documentation fixes.",
+      "priority": "High",
+      "summary": "Make a first contribution straightforward with clear setup steps and friendly guidance."
+    },
+    {
+      "name": "Release Readiness",
+      "owner": "Jordan Lee",
+      "status": "In progress",
+      "recentActivity": "Completed the compatibility pass; final release notes are in review.",
+      "priority": "Medium",
+      "summary": "Coordinate the final quality checks and communication for the upcoming release."
+    },
+    {
+      "name": "Community Signals",
+      "owner": "Avery Chen",
+      "status": "Needs attention",
+      "recentActivity": "The feedback review is waiting on responses from two project teams.",
+      "priority": "At risk",
+      "summary": "Bring community feedback into planning and make follow-up actions visible."
+    },
+    {
+      "name": "Docs Refresh",
+      "owner": "Sam Rivera",
+      "status": "On track",
+      "recentActivity": "Published the navigation update and gathered feedback from maintainers.",
+      "priority": "Low",
+      "summary": "Improve findability and keep the most-used project guides accurate."
+    }
+  ]
+}
